@@ -1,70 +1,77 @@
-<h1 align="center">Othmane - Offensive Security </h1>
+<h1 align="center">Othmane Mrichcha</h1>
 
 <p align="center">
-  <em>Active Directory · Hybrid Identity (Entra ID / Azure) · Cyber Threat Intelligence · Network Pivoting</em>
+  <strong>Offensive Security · Red Team · Penetration Testing</strong>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/othmane-mrichcha/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://app.hackthebox.com/users/3272941?profile-top-tab=machines&ownership-period=1M&profile-bottom-tab=prolabs"><img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=flat&logo=hackthebox&logoColor=black" alt="Hack The Box"></a>
-  <a href="mailto:othmane.mr.pro@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-informational?style=flat" alt="Email"></a>
+  <img src="https://img.shields.io/badge/CRTP-Certified%20Red%20Team%20Professional-dc2626?style=flat-square" alt="CRTP">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/othmane-mrichcha/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://app.hackthebox.com/users/3272941"><img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="Hack The Box"></a>
+  <a href="https://github.com/othmanemr-c"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="mailto:othmane.mr.pro@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-### Profile
-
-Offensive security practitioner specialized in **Active Directory attack chains**, **hybrid identity exploitation (Entra ID / Azure)**, and **cyber threat intelligence**.
-
-Engagements are conducted strictly within authorized, legal scopes, with attention to OPSEC, stealth, and audit traceability.
+Penetration tester and red team practitioner focused on **Active Directory**, **hybrid identity (Entra ID / Azure)**, and **Microsoft cloud environments**. I conduct gray-box assessments across on-prem and cloud environments with attention to OPSEC, stealth, and operational traceability.
 
 ---
 
-### Core Competencies
+### Certification
 
-**Active Directory & Windows**
-Full attack-chain execution — enumeration, credential abuse, lateral movement, privilege escalation, and domain dominance across on-prem and hybrid environments.
-
-**Network Pivoting & Post-Exploitation**
-Multi-hop routing through segmented networks, proxying external tooling into internal ranges, and reliable tunneling in constrained environments.
-
-**Web Application Security**
-Structured testing across injection, authentication, access control, and server-side request forgery classes.
+| Certification | Issuer |
+|---|---|
+| **CRTP** — Certified Red Team Professional | Altered Security |
 
 ---
 
-### ☁️ Cloud & Hybrid Identity
+### Areas of Focus
 
-Focused on the on-prem–to-cloud identity boundary, where the most impactful modern attack paths live.
+#### Active Directory & Windows Environments
+Full attack-chain execution — enumeration, credential abuse (Kerberoasting, AS-REP roasting, shadow credentials), lateral movement, privilege escalation, ACL abuse, and domain dominance across on-prem and hybrid environments.
 
-- **Entra ID / Azure AD** — enumeration, token abuse, conditional-access analysis, and identity-based privilege escalation
-- **Hybrid identity** — abuse of synchronization trust (AD Connect) and cross-boundary credential material
-- **Tooling** — AADInternals · ROADtools · AzureHound
+#### Cloud & Hybrid Identity
+Exploitation of the on-prem-to-cloud identity boundary — Entra ID enumeration, token abuse, conditional access bypass analysis, AD Connect synchronization trust abuse, and cross-boundary credential pivoting.
 
----
-### ⚙️ Reverse Engineering & Binary Exploitation
+#### Network Pivoting & Post-Exploitation
+Multi-hop routing through segmented networks, proxying external tooling into internal ranges, and reliable tunneling (SSH, Chisel, Ligolo) in constrained environments.
 
-Low-level work underpinning both malware analysis and exploit development.
-
-- **Static & dynamic analysis** — disassembly, control-flow reconstruction, and runtime debugging of native binaries
-- **x86-64 internals** — assembly, calling conventions, and memory layout as the foundation for shellcode and exploit primitives
-- **Binary exploitation** — memory-corruption fundamentals and mitigation-aware primitive development
-- **Tooling** — Ghidra · GDB (pwndbg) · radare2 · pwntools
-### 🛰️ Cyber Threat Intelligence
-
-Intelligence-led approach connecting offensive activity to observed adversary behavior.
-
-- **Malware analysis** — infostealer and ransomware triage, IOC extraction, TTP mapping
-- **Detection engineering** — authoring **YARA** and **Sigma** rules from analysis findings
-- **Platforms** — OpenCTI · MISP · Volatility 3
+#### Web Application Security
+Structured testing across injection, authentication, access control, and SSRF classes — with experience in bug bounty programs (YesWeHack, HackerOne).
 
 ---
 
-### Achievements
+### Tooling
+
+```
+Active Directory    Impacket · BloodHound · Rubeus · Certify · NetExec · Mimikatz · SharpHound
+Cloud / Hybrid      AADInternals · ROADtools · AzureHound · TokenTacticsV2 · GraphRunner
+Pivoting            Chisel · Ligolo-ng · sshuttle · proxychains
+Web                 Burp Suite · ffuf · Nuclei · SQLMap
+RE / Malware        Ghidra · GDB (pwndbg) · radare2 · x64dbg
+Detection           YARA · Sigma · Volatility 3 · OpenCTI · MISP
+```
+
+---
+
+### Projects
+
+| Project | Description |
+|---|---|
+| [**sigcheck**](https://github.com/othmanemr-c/sigcheck) | Go-based Windows Defender signature isolation tool — advanced DefenderCheck alternative |
+| [**GraphHound**](https://github.com/othmanemr-c/GraphHound) | BloodHound CE collector for Microsoft 365 workloads via Microsoft Graph |
+
+---
+
+### CTF Achievements
 
 - **8th place** — INPT CTF
 - **Top 10** — Cyberdune CTF
 
 ---
 
-<p align="center"><sub>All activity performed in authorized, legal contexts — for professional, educational, and defensive purposes.</sub></p>
+<p align="center"><sub>All activity performed within authorized, legal scopes — for professional, educational, and defensive purposes.</sub></p>
