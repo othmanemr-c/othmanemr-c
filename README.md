@@ -20,7 +20,7 @@ Penetration tester and red team practitioner focused on **Active Directory**, **
 
 ### Certification
 
-| Certification | Issuer |
+| Certification                              | Issuer |
 |---|---|
 | **CRTP** — Certified Red Team Professional | Altered Security |
 
@@ -38,7 +38,7 @@ Exploitation of the on-prem-to-cloud identity boundary — Entra ID enumeration,
 Multi-hop routing through segmented networks, proxying external tooling into internal ranges, and reliable tunneling (SSH, Chisel, Ligolo) in constrained environments.
 
 #### Web Application Security
-Structured testing across injection, authentication, access control, and SSRF classes — with experience in bug bounty programs (YesWeHack, HackerOne).
+Structured testing across injection, authentication, access control, and SSRF classes (HackerOne).
 
 ---
 
