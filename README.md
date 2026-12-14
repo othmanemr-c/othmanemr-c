@@ -4,9 +4,6 @@
   <strong>Offensive Security · Red Team · Penetration Testing</strong>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/CRTP-Certified%20Red%20Team%20Professional-dc2626?style=flat-square" alt="CRTP">
-</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/othmane-mrichcha/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
