@@ -10,11 +10,10 @@
 
 ## About
 
-I work on the offensive side of security, with a focus on Active Directory, Microsoft cloud and hybrid identity, and web application testing. Most of my time goes into internal assessments and adversary emulation: mapping how an environment is actually put together, finding the paths that matter, and writing up findings that a defender can act on.
+I work on the offensive side of security, with a focus on Active Directory, Microsoft cloud and hybrid identity, and web application testing. Most of my time goes into mapping how an environment is actually put together, finding the paths that matter, and writing up findings that a defender can act on.
 
 I also spend a fair amount of time on the other half of the problem. Reverse engineering and detection engineering keep me honest about what tooling really leaves behind, and they make the recommendations at the end of a report a lot more concrete.
 
-Always happy to talk shop, compare notes on a technique, or look at something together.
 
 ## Certification
 
