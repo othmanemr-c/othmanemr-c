@@ -60,7 +60,7 @@ Detection           YARA · Sigma · Volatility 3 · OpenCTI · MISP
 | Project | Description |
 |---|---|
 | [**sigcheck**](https://github.com/othmanemr-c/sigcheck) | Go-based Windows Defender signature isolation tool — advanced DefenderCheck alternative |
-| [**GraphHound**](https://github.com/othmanemr-c/GraphHound) | BloodHound CE collector for Microsoft 365 workloads via Microsoft Graph |
+| [**GraphHound**](In progress) | BloodHound CE collector for Microsoft 365 workloads via Microsoft Graph |
 
 ---
 
